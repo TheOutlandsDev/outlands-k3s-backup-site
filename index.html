@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Outlands K3s Backups creates encrypted recovery copies for an administrator-managed Kubernetes cluster.">
+  <title>Outlands K3s Backups</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="./">Outlands K3s Backups</a>
+    <nav aria-label="Site"><a href="privacy.html">Privacy policy</a></nav>
+  </header>
+  <main>
+    <h1>Outlands K3s Backups</h1>
+    <p class="intro">Encrypted recovery copies for an administrator-managed K3s cluster.</p>
+    <p>The backup service takes a consistent copy of the K3s database and its recovery credential, encrypts both on the source system, and uploads the encrypted archive to a private Google Drive folder selected by the administrator.</p>
+    <p>After uploading, the service downloads the encrypted archive and verifies its checksum. The administrator can use the archive to test recovery in an isolated environment.</p>
+    <h2>Google Drive access</h2>
+    <p>The administrator authorizes the backup service through Google. The service uses the authorization to upload and verify archives in the designated folder. This site provides documentation for the administrator and has no sign-in or public enrollment.</p>
+    <a class="action" href="privacy.html">Read the privacy policy</a>
+  </main>
+</body>
+</html>
