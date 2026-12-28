@@ -14,3 +14,9 @@ Outlands K3s Backups documents an administrator-operated recovery workflow for a
 - **Isolated restore rehearsed.** An earlier encrypted backup passed SQLite integrity, isolated K3s API readiness, an authenticated namespace read, and a match against the original public cluster CA. That restore result applies to the earlier archive.
 
 Backup archives, recovery credentials, and operational receipts are kept private.
+
+## Practice with fictional data
+
+Use the Blueprint's [control-plane restore readiness preview](https://github.com/TheOutlandsDev/outlands-private-workspace-blueprint/blob/92c1b232f15a80001bad9fd8d5eb453a6abe13d9/examples/k3s-control-plane-restore-readiness-preview/README.md) to practice checking backup and restore evidence.
+The [backup key retirement readiness preview](https://github.com/TheOutlandsDev/outlands-private-workspace-blueprint/blob/92c1b232f15a80001bad9fd8d5eb453a6abe13d9/examples/k3s-backup-key-retirement-readiness-preview/README.md) covers key-retirement evidence with fictional inputs.
+Both exercises use disposable fixtures.
