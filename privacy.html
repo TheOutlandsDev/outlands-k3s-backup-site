@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How Outlands K3s Backups uses, stores, and protects Google Drive data.">
+  <title>Privacy policy | Outlands K3s Backups</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="./">Outlands K3s Backups</a>
+    <nav aria-label="Site"><a href="privacy.html" aria-current="page">Privacy policy</a></nav>
+  </header>
+  <main>
+    <h1>Privacy policy</h1>
+    <p class="intro">How Outlands K3s Backups handles Google Drive data.</p>
+    <h2>Access and use</h2>
+    <p>The administrator connects their own Google account through OAuth. Google grants the standard Drive scope, which can permit access to more than the backup folder. The backup service is configured to use the designated private folder to list backup files, upload encrypted archives, and read back those archives to verify integrity.</p>
+    <h2>Storage and protection</h2>
+    <p>The cluster database and the credential needed to restore it are encrypted before upload. Google Drive stores the ciphertext and associated file metadata. The encryption passphrase is kept separately from the Drive archives. The backup host stores the Google OAuth credential in a restricted local configuration so the service can run on a schedule. Local backup receipts record file names, timestamps, and verification checksums.</p>
+    <h2>Sharing</h2>
+    <p>The service sends encrypted archives to Google Drive under the administrator’s authorization. It does not sell Google user data, use it for advertising, or share archive contents with other parties. These documentation pages do not include sign-in, analytics, or advertising. The web host may receive standard request information when serving the pages.</p>
+    <p>Use and transfer of information received from Google APIs conform to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+    <h2>Retention, deletion, and revocation</h2>
+    <p>The administrator controls backup retention and can delete archives from the backup folder in Google Drive. The service does not automatically delete Drive archives. The administrator can revoke OAuth access through <a href="https://myaccount.google.com/connections">Google Account connections</a>. Revocation stops access through that grant. To ask about this policy or request deletion, use the support contact shown on the app’s Google consent screen.</p>
+    <a class="action" href="./">Back to the homepage</a>
+  </main>
+</body>
+</html>
